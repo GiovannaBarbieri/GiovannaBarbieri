@@ -41,7 +41,7 @@ Atualmente atuo como **Gerente de Projetos na Advise Brasil**, liderando projeto
 ## 📚 Formação Acadêmica
 
 - 🎓 **Pós-graduação em Inteligência Artificial e Data Science** *(em andamento)*  
-- 🎓 **Pós-graduação em Engenharia de Software com Ênfase em Qualidade e Testes de Software*  
+- 🎓 Pós-graduação em Engenharia de Software com Ênfase em Qualidade e Testes de Software  
 - 🎓 Pós-graduação em Desenvolvimento para Dispositivos Móveis  
 - 🎓 Tecnólogo em Análise e Desenvolvimento de Sistemas  
 
@@ -59,6 +59,7 @@ Aqui você encontrará projetos voltados a:
 📌 **Projeto em destaque:**  
 - **ControleOS** – Sistema para gestão de ordens de serviço, equipamentos e processos internos
 - **DoaPet** - Plataforma web para **doação e adoção de pets**, facilitando o cadastro de animais e o contato entre pessoas interessadas.
+- **DoeAjude** - Plataforma web para conectar **doadores a instituições** que precisam de apoio.
 
 ---
 
