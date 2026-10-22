@@ -1,74 +1,33 @@
-# 👋 Olá, eu sou a Giovanna Barbieri
+# Giovanna Barbieri
 
-🎯 **Gerente de Projetos em Tecnologia da Informação**, com experiência em gestão ágil, desenvolvimento de software e análise de dados.
+**Analista de Projetos de TI | Engenharia de Software | Inteligência Artificial**
 
-Atualmente atuo como **Gerente de Projetos na Advise Brasil**, liderando projetos de software desde o planejamento até a entrega, garantindo alinhamento entre áreas técnicas e de negócio, controle de prazos, riscos e qualidade das entregas.
+Atuo como Analista de Projetos na **Advise**, com experiência em gestão de projetos de software, metodologias ágeis, engenharia de software e melhoria contínua de processos.
 
----
+Tenho atuação em desenvolvimento de sistemas, análise de dados, automação e aplicação de **Inteligência Artificial na otimização de processos e no ciclo de desenvolvimento de software**, conectando tecnologia e necessidades de negócio.
 
-## 💼 Atuação Profissional
+## Competências e Tecnologias
 
-- Gestão de projetos de software em ambientes ágeis (**Scrum & Kanban**)
-- Planejamento, execução, monitoramento e encerramento de projetos
-- Gestão de sprints, backlog, prazos e stakeholders
-- Análise de requisitos e definição de escopo
-- Automação de processos administrativos e de TI
-- Criação de **dashboards e indicadores em Power BI**
-- Padronização de documentações técnicas e gerenciais
-- Melhoria contínua de processos e qualidade das entregas
+- **Gestão:** Scrum, Kanban, planejamento de projetos, backlog e sprints.
+- **Inteligência Artificial:** IA generativa, automação e IA aplicada à engenharia de software.
+- **Desenvolvimento:** C#, ASP.NET, PHP, Node.js, JavaScript e React.
+- **Banco de Dados:** PostgreSQL, MySQL, SQL Server e NoSQL.
+- **Ferramentas:** Git, AWS, TFS e Linux.
 
----
+## Formação Acadêmica
 
-## 🛠️ Tecnologias & Ferramentas
+- Pós-graduação em Inteligência Artificial e Data Science
+- Pós-graduação em Engenharia de Software, Qualidade e Testes
+- Pós-graduação em Desenvolvimento para Dispositivos Móveis
+- Tecnólogo em Análise e Desenvolvimento de Sistemas
 
-**Back-end**  
-- PHP, C#, ASP.NET, Node.js
+## Projetos
 
-**Front-end**  
-- JavaScript, React, HTML5, CSS3, Bootstrap
+- **Controle Financeiro:** Sistema web para gestão financeira, movimentações, contas, cartões e relatórios.
+- **ControleOS:** Sistema de gestão de ordens de serviço e equipamentos.
+- **DoaPet:** Plataforma web de doação e adoção de animais.
+- **DoeAjude:** Plataforma de conexão entre doadores e instituições.
 
-**Banco de Dados**  
-- MySQL, SQL Server, NoSQL
+## Contato
 
-**Ferramentas & Plataformas**  
-- Git, AWS, Linux, TFS (Team Foundation Server), Power BI, Google Workspace, MdBook
-
-**Metodologias**  
-- Scrum, Kanban
-
----
-
-## 📚 Formação Acadêmica
-
-- 🎓 **Pós-graduação em Inteligência Artificial e Data Science** *(em andamento)*  
-- 🎓 Pós-graduação em Engenharia de Software com Ênfase em Qualidade e Testes de Software  
-- 🎓 Pós-graduação em Desenvolvimento para Dispositivos Móveis  
-- 🎓 Tecnólogo em Análise e Desenvolvimento de Sistemas  
-
----
-
-## 🚀 Projetos em Destaque
-
-Aqui você encontrará projetos voltados a:
-
-- Sistemas web e automação de processos
-- Gestão de projetos e controle operacional
-- Dashboards, indicadores e análise de dados
-- Estudos e experimentos em engenharia de software, qualidade e testes
-
-📌 **Projeto em destaque:**  
-- **ControleOS** – Sistema para gestão de ordens de serviço, equipamentos e processos internos
-- **DoaPet** - Plataforma web para **doação e adoção de pets**, facilitando o cadastro de animais e o contato entre pessoas interessadas.
-- **DoeAjude** - Plataforma web para conectar **doadores a instituições** que precisam de apoio.
-
----
-
-## 📫 Vamos nos conectar?
-
-- 🌐 Portfólio: *página em manutenção*
-- 💼 LinkedIn: *www.linkedin.com/in/giovannambarbieri*
-- 📧 E-mail: *em breve*
-
----
-
-⭐ *Este perfil é atualizado continuamente com novos projetos, estudos e melhorias.*
+[LinkedIn](https://www.linkedin.com/in/giovannambarbieri)
